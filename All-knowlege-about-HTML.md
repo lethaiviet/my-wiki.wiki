@@ -130,4 +130,27 @@
 </li>
 </td>
 </tr>
+
+
+<tr>
+    <td> 08</td>
+    <td> 
+        Some tags related to basic text formating
+        <li><b>&lt;i&gt;</b> tag makes the enclosed content displayed italic.</li>
+        <li><b>&lt;b&gt;</b> tag makes the enclosed content displayed bold.</li>
+    </td>
+    <td>
+
+<li>Input:
+
+```html
+<p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
+```
+</li>
+
+<li>Output:
+    <p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
+</li>
+</td>
+</tr>
 </table>
