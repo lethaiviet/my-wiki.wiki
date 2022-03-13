@@ -68,4 +68,33 @@
 ```
 </td>
 </tr>
+
+<tr>
+    <td> 05</td>
+    <td> 
+        <li><b>&lt;h1&gt; to &lt;h6&gt;</b></li>
+    </td>
+    <td>
+<li>Input:
+
+```html
+<h1>This is heading 1</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<h4>This is heading 4</h4>
+<h5>This is heading 5</h5>
+<h6>This is heading 6</h6>
+```
+</li>
+
+<li>Output:
+<h1>This is heading 1</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<h4>This is heading 4</h4>
+<h5>This is heading 5</h5>
+<h6>This is heading 6</h6>
+</li>
+</td>
+</tr>
 </table>
