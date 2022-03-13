@@ -53,4 +53,19 @@
 ```
 </td>
 </tr>
+
+<tr>
+    <td> 04</td>
+    <td> 
+        <li><b>&lt;body&gt;</b> element contains all the content of page.</li>
+    </td>
+    <td>
+
+```html
+<body>
+//the body's page is defined here
+</body>
+```
+</td>
+</tr>
 </table>
