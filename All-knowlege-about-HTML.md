@@ -136,13 +136,34 @@
     <td> 08</td>
     <td> 
         Some tags related to basic text formating.
+    </td>
+    <td>
         <li><b>&lt;i&gt;</b> tag makes the enclosed content displayed <i>italic</i>.</li>
         <li><b>&lt;em&gt;</b> tag makes the enclosed content displayed <em>emphasized </em>.</li>
         <li><b>&lt;b&gt;</b> tag makes the enclosed content displayed <b>bold</b>.</li>
         <li><b>&lt;strong&gt;</b> tag makes the enclosed content displayed <strong>strong</strong>.</li>
         <li><b>&lt;mark&gt;</b> tag makes the enclosed content displayed <mark>marked</mark>.</li>
         <li><b>&lt;u&gt;</b> tag makes the enclosed content displayed <u>underlined</u>.</li>
+</td>
+</tr>
+
+<tr>
+    <td> 09</td>
+    <td> 
+        <li><b>&lt;a&gt;</b> tags define a hyperline.</li>
     </td>
-    <td></td>
+    <td>
+
+<li>Input:
+
+```html
+<p>This is a hyperlink. Click <a href="URL link">here</a>.</p>
+```
+</li>
+
+<li>Output:
+    <p>This is a hyperlink. Click <a href="URL link">here</a>.</p>
+</li>
+</td>
 </tr>
 </table>
