@@ -9,7 +9,11 @@
 
 <tr>
     <td> 01</td>
-    <td> HTML &lt;!DOCTYPE&gt; declaration must be added on the top of <b>.html</b> files</td>
+    <td> 
+        <li>HTML &lt;!DOCTYPE&gt; declaration must be added on the top of <b>.html</b> files.</li>
+        <li>It's NOT a tag.</li>
+        <li>It's an instruction to talk with our browser about the version of HTML page is written in.</li>
+    </td>
     <td>
 
 ```html
