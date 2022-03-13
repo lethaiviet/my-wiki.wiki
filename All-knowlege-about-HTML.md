@@ -97,4 +97,37 @@
 </li>
 </td>
 </tr>
+
+<tr>
+    <td> 06</td>
+    <td> 
+        <li><b>&lt;p&gt;</b> tag defines a paragraph.</li>
+    </td>
+    <td>
+
+```html
+<p>This is some text in a paragraph.</p>
+```
+</td>
+</tr>
+
+<tr>
+    <td> 07</td>
+    <td> 
+        <li><b>&lt;br&gt;</b> and <b>&lt;hr&gt;</b> tags define a breakline and a horizontal line.</li>
+    </td>
+    <td>
+
+<li>Input:
+
+```html
+<p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
+```
+</li>
+
+<li>Output:
+    <p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
+</li>
+</td>
+</tr>
 </table>
