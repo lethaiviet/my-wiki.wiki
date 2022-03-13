@@ -37,4 +37,20 @@
 ```
 </td>
 </tr>
+
+<tr>
+    <td> 03</td>
+    <td> 
+        <li><b>&lt;head&gt;</b> element contains all the head elements.</li>
+        <li>It includes style, script, document, meta info, ect.</li>
+    </td>
+    <td>
+
+```html
+<head>
+<title>The Title of Page</title>
+</head>
+```
+</td>
+</tr>
 </table>
