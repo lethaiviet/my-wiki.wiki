@@ -22,4 +22,19 @@
 </td>
 </tr>
 
+<tr>
+    <td> 02</td>
+    <td> 
+        <li><b>&lt;html&gt;</b> tag represents the root of HTML doc.</li>
+        <li>It contains all, except for &lt;!DOCTYPE&gt;.</li>
+    </td>
+    <td>
+
+```html
+<html>
+<!--the content page is written here.-->
+</html>
+```
+</td>
+</tr>
 </table>
