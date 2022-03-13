@@ -135,22 +135,14 @@
 <tr>
     <td> 08</td>
     <td> 
-        Some tags related to basic text formating
-        <li><b>&lt;i&gt;</b> tag makes the enclosed content displayed italic.</li>
-        <li><b>&lt;b&gt;</b> tag makes the enclosed content displayed bold.</li>
+        Some tags related to basic text formating.
+        <li><b>&lt;i&gt;</b> tag makes the enclosed content displayed <i>italic</i>.</li>
+        <li><b>&lt;em&gt;</b> tag makes the enclosed content displayed <em>emphasized </em>.</li>
+        <li><b>&lt;b&gt;</b> tag makes the enclosed content displayed <b>bold</b>.</li>
+        <li><b>&lt;strong&gt;</b> tag makes the enclosed content displayed <strong>strong</strong>.</li>
+        <li><b>&lt;mark&gt;</b> tag makes the enclosed content displayed <mark>marked</mark>.</li>
+        <li><b>&lt;u&gt;</b> tag makes the enclosed content displayed <u>underlined</u>.</li>
     </td>
-    <td>
-
-<li>Input:
-
-```html
-<p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
-```
-</li>
-
-<li>Output:
-    <p>I want a breakline here. <br> And here is a horizontal line.<hr> </p>
-</li>
-</td>
+    <td></td>
 </tr>
 </table>
