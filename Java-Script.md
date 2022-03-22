@@ -19,7 +19,7 @@ Array(4).fill(0);
 </tr>
 
 <tr>
-    <td> 01</td>
+    <td> 02</td>
     <td> import, export, export default</td>
     <td>
 
@@ -46,6 +46,28 @@ Note:
 <li>DON'T use <b>curly braces</b> when importing default export</li>
 <li>Use <b>curly braces</b> when importing default export</li>
 
+</td>
+</tr>
+
+<tr>
+    <td> 03</td>
+    <td> Merge 2 arrars (don't remove duplication)</td>
+    <td>
+
+```javascript
+const newArray = [...array01, ...array02];
+```
+</td>
+</tr>
+
+<tr>
+    <td> 04</td>
+    <td> Merge 2 arrars (remove duplication)</td>
+    <td>
+
+```javascript
+const newArray = [new Set([...array01, ...array02])];
+```
 </td>
 </tr>
 </table>
