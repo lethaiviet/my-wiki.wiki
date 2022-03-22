@@ -51,7 +51,7 @@ Note:
 
 <tr>
     <td> 03</td>
-    <td> Merge 2 arrars (don't remove duplication)</td>
+    <td> Merge 2 arrays (don't remove duplication)</td>
     <td>
 
 ```javascript
@@ -62,11 +62,38 @@ const newArray = [...array01, ...array02];
 
 <tr>
     <td> 04</td>
-    <td> Merge 2 arrars (remove duplication)</td>
+    <td> Merge 2 arrays (remove duplication)</td>
     <td>
 
 ```javascript
 const newArray = [new Set([...array01, ...array02])];
+```
+</td>
+</tr>
+
+</tr>
+
+<tr>
+    <td> 05</td>
+    <td> Convert char to ASCII </td>
+    <td>
+
+```javascript
+// the first parameter is the index of the string to convert to an ascii code
+"A".charCodeAt(0);
+//output: 65
+```
+</td>
+</tr>
+
+<tr>
+    <td> 06</td>
+    <td> Convert ASCII to char</td>
+    <td>
+
+```javascript
+let ascii = 'a'.charCodeAt(0); // 97
+let char = String.fromCharCode(ascii); // 'a'
 ```
 </td>
 </tr>
