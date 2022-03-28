@@ -14,7 +14,7 @@
 - Run `heroku git:remote -a "your-app-name-heroku"` to link your branch to heroku server.
 - Run `git add .` and `git commit -am "initial commit"` to commit source (or use TortoiseGit GUI).
 - Run `git push heroku master` to deploy your branch to heroku server.
-- If there's any error, run `heroku log -t -a "your-app-name-heroku"` to tail the logs live.
+- If there's any error, run `heroku logs -t -a "your-app-name-heroku"` to tail the logs live.
 - Run `heroku restart -a "your-app-name-heroku"` to restart app without pushing a new version.
 
 NOTE: Check the scripts section of the "package.json" file in your source code. It should be similar to the example below:
