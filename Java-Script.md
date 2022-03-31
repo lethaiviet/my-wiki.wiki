@@ -97,4 +97,24 @@ let char = String.fromCharCode(ascii); // 'a'
 ```
 </td>
 </tr>
+
+<tr>
+    <td> 07</td>
+    <td> Map in javascript</td>
+    <td>
+
+```javascript
+let map = new Map(); //create map with the keyword new and Map
+map.put(key, value); //put an entry to map
+map.get(key); //get the value of map by key
+
+map.has(key); //return true if the map exists key
+map.size; //return the size of map
+
+for(let [key, value] of map.entries()) {
+  //list key, value of map
+}
+```
+</td>
+</tr>
 </table>
