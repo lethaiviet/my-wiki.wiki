@@ -105,6 +105,8 @@ let char = String.fromCharCode(ascii); // 'a'
 
 ```javascript
 let map = new Map(); //create map with the keyword new and Map
+let values = [...map.values()];
+let keys = [...map.keys()];
 map.put(key, value); //put an entry to map
 map.get(key); //get the value of map by key
 
