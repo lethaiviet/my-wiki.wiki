@@ -119,4 +119,23 @@ for(let [key, value] of map.entries()) {
 ```
 </td>
 </tr>
+
+<tr>
+    <td> 08</td>
+    <td> Create a new dict from a list of object </td>
+    <td>
+
+```javascript
+const products = [
+        { product: 'banana', price: 2 },
+        { product: 'mango', price: 1 },
+];
+const newArr = products.map(x => ({ [x.product]: x.price }));
+console.table(newArr) // [{banana: 2}, {mango: 1}];
+
+const newDict = Object.assign({}, ...newArr);
+console.table(newDict) // {banana: 2, mango: 1};
+```
+</td>
+</tr>
 </table>
