@@ -11,3 +11,11 @@ And create app with:
 ```bat
 create-app-react your-app-name
 ```
+
+## How to kill client-server-React
+Sometimes, we turn off incorrectly the client-server. Then we cannot redeploy with the default port. We need to kill the existing port by [kill-port](https://www.npmjs.com/package/kill-port)
+```
+npm install --global kill-port
+kill-port 3000
+```
+
