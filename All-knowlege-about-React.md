@@ -67,3 +67,39 @@ module.exports = {
 ```bat
 npm run storybook
 ```
+
+## How to set up "path aliases" in React app
+Import without setup "path aliases"
+
+```javascript
+import {Button} from './../../../../components/Button'
+```
+
+And import with setup "path aliases"
+
+```javascript
+import {Button} from '@components/Button'
+```
+
+1. Open cmd and go to our project on your local
+
+```bat
+npm i @craco/craco --save
+```
+
+2. Create `craco.config.js` on the root directory
+
+```javascript
+//craco.config.js
+const path = require('path');
+
+module.exports = {
+    webpack: {
+        alias: {
+            '@': path.resolve(__dirname, 'src'),
+            '@assets': path.resolve(__dirname, 'src/assets'),
+            '@components': path.resolve(__dirname, 'src/components/'),
+        },
+    },
+};
+```
