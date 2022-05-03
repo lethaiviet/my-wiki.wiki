@@ -1,13 +1,13 @@
 ## How to create a first app with react
 
 To create a first app with react, it's really easy if you installed [Nodejs and npm](https://nodejs.org/en/).
-Before creating an app, You need to install with the below commands
+Before creating an app, You need to install it with the below commands
 ```bat
 npm install -g fs-extra
 npm install -g create-app-react
 ```
 
-And create app with:
+And create an app with:
 ```bat
 create-app-react your-app-name
 ```
@@ -19,3 +19,51 @@ npm install --global kill-port
 kill-port 3000
 ```
 
+## How to set up "Story Book" with React
+When working on a big project, usually we need to write the document or confluence for our team can update and also follow the new code/ new UI that someone adds to our project. [StoryBook](https://storybook.js.org/) will help us resolve this issue.
+
+1. Open cmd and go to our project on your local
+
+```bat
+npm i @storybook/react --save
+```
+
+if there's an error related to react version. We get out of it by
+
+```bat
+npm i @storybook/react --save --legacy-peer-deps
+```
+
+2. Open `package.json` > add the code below:
+
+```json
+  //Open storybook on the port 9001 with the config file in the `prj-name/.storybook` 
+  "scripts": {
+    "storybook": "start-storybook -p 9001 -c .storybook"
+  },
+```
+3. Creat the .storybook folder and a file main.js with the content below
+
+```javascript
+// .storybook/main.js
+
+module.exports = {
+    addons: ['@storybook/addon-essentials'],
+    babel: async (options) => ({
+        // Update your babel configuration here
+        ...options,
+    }),
+    framework: '@storybook/react',
+    stories: ['../src/**/*.stories.@(js|mdx)'],
+    webpackFinal: async (config, { configType }) => {
+        // Make whatever fine-grained changes you need
+        // Return the altered config
+        return config;
+    },
+};
+```
+4. Finally, we can open `storybook` with:
+
+```bat
+npm run storybook
+```
