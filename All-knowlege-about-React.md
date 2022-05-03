@@ -103,3 +103,39 @@ module.exports = {
     },
 };
 ```
+
+3. Update `package.json` scripts section by replacing commands for craco instead of react-scripts.
+
+```json
+  "scripts": {
+    "start": "craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "eject": "craco eject",
+  },
+```
+
+4. VS Code aliases setup > Create `jsconfig.json` on the root directory
+
+```json
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ],
+            "@assets/*": [
+                "./src/assets/*"
+            ],
+            "@components/*": [
+                "./src/components/*"
+            ],
+        },
+    },
+    "exclude": [
+        "node_modules"
+    ]
+}
+```
+
