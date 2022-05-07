@@ -116,6 +116,17 @@ map.size; //return the size of map
 for(let [key, value] of map.entries()) {
   //list key, value of map
 }
+
+const map = new Map([
+  ['name', 'Tom'],
+  ['country', 'Chile'],
+]);
+
+//Convert Map to Object
+const obj = Object.fromEntries(map); //{name: 'Tom', country: 'Chile'}
+
+// ✅ Convert Object to Map
+const newMap = new Map(Object.entries(obj)); //{'name' => 'Tom', 'country' => 'Chile'}
 ```
 </td>
 </tr>
