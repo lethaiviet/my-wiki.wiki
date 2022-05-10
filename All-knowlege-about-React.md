@@ -139,3 +139,29 @@ module.exports = {
 }
 ```
 
+## How to use Styled Component with React
+
+[Migrating to styled-components cheatsheet](https://jsramblings.com/migrating-to-styled-components-cheatsheet/)
+
+We can use the dynamic className in Styled Component:
+
+```javascript
+export const StyledNavImg = styled.div`
+    height: 29px;
+    width: 28px;
+    align-items: center;
+    margin: 0 auto 0 auto;
+
+    ${props => `
+        &.${props.className} {
+            content: url(${getNavItemImage(props.name).default});
+        }
+
+        ${StyledNavLink}.active &.${props.className},
+        ${StyledNavLink}:hover &.${props.className} {
+            content: url(${getNavItemImage(props.name).active});
+        }
+    `}
+`
+```
+
