@@ -9,7 +9,7 @@ npm install -g create-app-react
 
 And create an app with:
 ```bat
-create-app-react your-app-name
+npx create-react-app your-app-name
 ```
 
 ## How to kill client-server-React
