@@ -138,6 +138,40 @@ module.exports = {
     ]
 }
 ```
+if your project is using typescript. You need to:
++ Make a file `tsconfig.path.json` on the root project
+
+```json
+//tsconfig.path.json
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ],
+            "@assets/*": [
+                "./src/assets/*"
+            ],
+            "@components/*": [
+                "./src/components/*"
+            ],
+            ...
+        },
+    }
+}
+```
+
+and add it to `tsconfig.json` by 
+
+```json
+//tsconfig.json
+{
+...
+  "extends": "./tsconfig.path.json",
+...
+}
+```
 
 ## How to use Styled Component with React
 
