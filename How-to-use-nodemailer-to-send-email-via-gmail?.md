@@ -1,6 +1,6 @@
-To can use nodemailer, you need to understand more profound about it [https://nodemailer.com/about/](https://nodemailer.com/about/).
+To use nodemailer, you need to understand more deeply about it [https://nodemailer.com/about/](https://nodemailer.com/about/).
 
-You CANNOT use the way below to access Gmail and send email
+You CANNOT use the normal way below to access Gmail and send email
 ```javascript
 nodemailer.createTransport({
   pool: true,
@@ -13,3 +13,16 @@ nodemailer.createTransport({
   },
 });
 ```
+Because you need setup your account Gmail with "**Less secure apps**" but the feature is no longer supported by google
+![image](https://user-images.githubusercontent.com/59600580/175294204-bd56e74e-9f36-40bd-a618-c3c385fecd90.png)
+
+Hence, we should use nodemailer with auth02.
+
+1.Setup Account Gmail following all steps in [Installation > Create client_secret.json for your account gmail](https://github.com/lethaiviet/GmailAPI#installation)
+ 
+On "9.Fill out the form as the image" steps. We have some little different 
+1. Select: Create creadentials > oauth client ID
+2. Select "Web application" type
+3. Set `https://developers.google.com/oauthplayground` to **Authorized redirect URIs**
+
+![image](https://user-images.githubusercontent.com/59600580/175295571-7b02e7a5-2ee3-4ffe-8630-faa1433b50c3.png)
