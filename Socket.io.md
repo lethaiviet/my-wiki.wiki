@@ -2,7 +2,7 @@ All documents about socket.io [here](https://socket.io/)
 
 Get started with the chat application [here](https://socket.io/get-started/chat)
 
-###Create a server with socket.io
+### Create a server with socket.io
 
 + install sokect.io lib
 
@@ -28,7 +28,7 @@ io.on("connection", (socket) => {
 httpServer.listen(3000);
 ```
 
-###Create a client with socket.io
+### Create a client with socket.io
 
 ```
 npm install socket.io-client
