@@ -66,4 +66,12 @@ socket.on("connect", () => {
 
 ```
 
+### More tips
 
+should use the snippet code below during develement
+
+```
+socket.onAny((event, ...args) => {
+  console.log(event, args);
+});
+```
