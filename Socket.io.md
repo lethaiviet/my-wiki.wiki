@@ -21,8 +21,14 @@ const app = express();
 const httpServer = createServer(app);
 const io = new Server(httpServer, { /* options */ });
 
+//use io.on with 'connection' keyword to create a socket on server
 io.on("connection", (socket) => {
+
+    //when any client connect to socket will print id to the console
     console.log(socket.id);
+
+    //wait get message from client
+    socket.on("send-messages", (msg) => console.log(msg))
 });
 
 httpServer.listen(3000);
@@ -39,9 +45,23 @@ npm install socket.io-client
 ```javascript
 const { io } = require("socket.io-client");
 
+//create socket with domain is localhost with port 3000
 const socket = io("http://localhost:3000");
 
+//connect to socket server
 socket.on("connect", () => {
+
+    //after connecting, show socket id on console
     console.log(socket.id);
+
+    //use socket.connected to check connection is success or not
+    console.log(`Currentlly, isConnected: ${socket.connected}`)
+
+    //send message to socket server
+    socket.emit("send-messages", "this is a message from client")
 });
+
+
 ```
+
+
