@@ -1,6 +1,6 @@
 All documents about socket.io [here](https://socket.io/)
 
-Create a [here](https://socket.io/docs/v4/rooms/)room with socket.io 
+Create a room with socket.io [here](https://socket.io/docs/v4/rooms/) 
 
 Get started with the chat application [here](https://socket.io/get-started/chat)
 
