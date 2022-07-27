@@ -16,6 +16,7 @@
 - Run `git push heroku master` to deploy your branch to heroku server.
 - If there's any error, run `heroku logs -t -a "your-app-name-heroku"` to tail the logs live.
 - Run `heroku restart -a "your-app-name-heroku"` to restart app without pushing a new version.
+- Open bash with `heroku run bash --app myaplication`
 
 NOTE: Check the scripts section of the "package.json" file in your source code. It should be similar to the example below:
 ```
