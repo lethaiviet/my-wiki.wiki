@@ -1,4 +1,6 @@
 ```@startuml
+skinparam linetype polyline
+skinparam linetype ortho
 
 package "redux" {
   component "Redux Store" {
@@ -31,5 +33,9 @@ package "React Components" {
     [Overlay]
 }
 
+redux -d-> "React Components"
+redux -d-> "API Layer"
+redux -d-> "Sportlight"
 @enduml
+
 ```
