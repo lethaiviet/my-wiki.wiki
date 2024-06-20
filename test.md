@@ -1,4 +1,4 @@
-@startuml
+```@startuml
 
 package "redux" {
   component "Redux Store" {
@@ -32,3 +32,4 @@ package "React Components" {
 }
 
 @enduml
+```
